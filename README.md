@@ -25,18 +25,6 @@ Swing & AWT (for GUI)
 
 Socket Programming (TCP sockets for communication)
 
-📂 Project Structure
-ChatApp/
-│
-├── src/
-│   ├── Server.java        # Server-side code
-│   ├── Client.java        # Client-side code
-│   ├── ChatWindow.java    # GUI for chatting
-│   └── ...                # Additional utilities
-│
-├── README.md              # Project documentation
-└── LICENSE                # (Optional) License file
-
 ⚙️ How to Run
 
 Clone the Repository
